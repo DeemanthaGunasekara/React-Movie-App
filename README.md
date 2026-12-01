@@ -61,4 +61,4 @@ Run inside the `Frontend` directory:
 
 ## 📄 License
 
-MIT License
+A Software Engineering Project By Deemantha Gunasekara. MIT License
